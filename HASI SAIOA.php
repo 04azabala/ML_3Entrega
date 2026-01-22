@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Hasi saioa</title>
-     <link rel="stylesheet" href="CSS_Erronka.css" />
+    <link rel="stylesheet" href="CSS_Erronka.css" />
     <link rel="icon" type="image/png" href="SECONDS AGO LOGO.png"/>
 </head>
 <body>
